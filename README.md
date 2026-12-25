@@ -1,130 +1,125 @@
-# Oceanborn
+# Oceanborn (v2)
 
-*Sechster Song im Stil von **ALLEYCVT & LEVEL UP – "BELIEVE"** (Monstercat Uncaged, November 2025), gebaut nach dem Rezept von **Skyfire**: melodischer Dubstep, schwebende Frauenstimme am Anfang, glitzernder Arp-Build, knurrender Halftime-Drop, zweiter Drop mit pumpendem Four-on-the-Floor, wenig Text, lange Drops. Neuer Titel, neues Thema, neue Hook, neuer Chop, neues Markenzeichen. Keine Originalzeilen oder Melodien.*
+*Melodischer Dubstep nach dem Skyfire-Rezept (Stil wie ALLEYCVT & LEVEL UP – "BELIEVE"): Halftime-Growl-Drop, zweiter Drop mit Four-on-the-Floor, wenig Text, lange Drops. Keine Originalzeilen oder Melodien.*
 
-> **Hinweis:** Das Audio konnte ich nicht anhören. Tempo und Tonart sind typische Werte für melodischen Dubstep, gewählt nah an Skyfire.
+**Neu in v2 nach Marcels Feedback:**
+- **Kein leises Intro.** Statt Meeresrauschen und Walgesang startet der Song mit einem Wellenbruch direkt in den Drop. Volle Lautstärke ab Sekunde 1.
+- **Trockene, nahe Stimme** statt Hall-Stimme.
+- **Kein Chor, kein Glockenspiel.** Chor-"Oh-oh" und glitzernde Tropfen-Arps sind raus. Das Arp ist jetzt ein kurzer, harter Pluck.
+- **Breakdown bleibt laut:** Kick und Sub laufen durch, kein Klavier-Loch.
+- **Ende auf den Punkt:** letzter Chop, Wellenbruch, aus.
 
----
-
-## 1. Was von Skyfire bleibt, was neu ist
-
-| Element | Skyfire | Oceanborn |
-|---|---|---|
-| **Einstieg** | Frauenstimme mit Hall, Pads | Frauenstimme mit Hall, Pads, Meeresrauschen und ein fernes Walsingen |
-| **Build** | Glitzernder Arp in Achteln | Glitzernder Arp in Achteln, der wie Wassertropfen klingt (Pluck mit Pitch-Down) |
-| **Drop 1** | Halftime, Growls, Chop "sky-sky" | Halftime, Growls, Chop "o-o-oceanborn" |
-| **Drop 2** | Four-on-the-Floor, Bass-House-Wobbles | Four-on-the-Floor, Bass-House-Wobbles, Supersaws, dazu Chor-"Oh-oh" |
-| **Markenzeichen-FX** | Streichholz zischt | **Welle bricht**, dann klingt alles eine Sekunde wie unter Wasser (dumpf, Tiefpass), dann Drop |
-| **Gefühl** | Dunkelheit selbst anzünden | Wer im Sturm geboren ist, fürchtet die Tiefe nicht |
+> **Hinweis:** Das Audio konnte ich nicht anhören. Tempo und Tonart sind typische Werte für melodischen Dubstep.
 
 ---
 
-## 2. Eckdaten
+## 1. Eckdaten
 
 | | |
 |---|---|
-| **Tempo** | 150 BPM (Drop 1 halftime = fühlt sich wie 75 an; Drop 2 gerade Kick) |
+| **Tempo** | 150 BPM (Halftime-Teile fühlen sich wie 75 an, Drop 2 gerade Kick) |
 | **Tonart** | G-Moll |
-| **Akkorde** | Gm – E♭ – B♭ – F (i – VI – III – VII), gleiche Formel wie Skyfire |
-| **Stimme** | Helle, schwebende Frauenstimme, viel Hall |
-| **Länge** | ca. 3:15 |
+| **Akkorde** | Gm – E♭ – B♭ – F |
+| **Stimme** | Frauenstimme, trocken und nah, selbstbewusst, kein Hall |
+| **Länge** | ca. 3:00 |
 | **Thema** | Untergehen und stärker wieder auftauchen: das Meer ist kein Feind, sondern Herkunft |
-| **Hook-Trick** | Chop "o-o-oceanborn" + Wellenbruch mit Unterwasser-Moment vor jedem Drop |
+| **Hook-Trick** | Chop "o-o-oceanborn" + Wellenbruch mit kurzem Unterwasser-Filter vor jedem Drop |
 
 ---
 
-## 3. Songtext
+## 2. Songtext
 
-Wenig Text, lange Drops.
+**[Cold Open – Wellenbruch, sofort Drop-Beat, Growl-Bass, Chop]**
+O-o-oceanborn!
+O-o-oceanborn!
 
-**[Intro – Pads, Meeresrauschen, Walsingen, Frauenstimme mit Hall]**
+**[Strophe – Halftime-Beat läuft weiter, Bass gefiltert, Stimme trocken und nah]**
 They tried to pull me down below,
 where the cold and silence grow.
-But the waves just sing my name,
+But the waves just call my name,
 I was born from where they came.
 
-**[Build – Tropfen-Arp, Riser]**
-Let it rise… let it rise…
-Let it rise… let it rise…
+**[Build – harter Pluck-Arp, Snare-Roll, Riser]**
+Let it rise! Let it rise!
+Let it rise! Let it rise!
 I am oceanborn!
 
-*(Welle bricht, eine Sekunde dumpf wie unter Wasser)*
+*(Welle bricht, ein Takt dumpf wie unter Wasser, Filter reißt auf)*
 
 **[Drop 1 – Halftime-Dubstep, Growls, Chop]**
 O-o-oceanborn!
 *(lang instrumental)*
 
-**[Breakdown – Klavier, Engels-Chor, Frauenstimme]**
+**[Breakdown – Kick und Sub laufen weiter, Growls pausieren]**
 Every tide that knocked me down
 taught me how to never drown.
 
 **[Build 2 – Snare-Roll, Arp wird schneller]**
-Let it rise… let it rise…
+Let it rise! Let it rise!
 I am oceanborn!
 
 *(Welle bricht, Unterwasser-Moment)*
 
-**[Drop 2 – Four-on-the-Floor, Bass-House-Wobbles, Supersaws, Chor]**
+**[Drop 2 – Four-on-the-Floor, Bass-House-Wobbles, Supersaws]**
 O-o-oceanborn!
-*(lang instrumental, Chor "Oh-oh")*
+*(lang instrumental, Ad-lib "Rise!")*
 
-**[Outro – Pads, Meeresrauschen, Stimme allein]**
-…I was born from where they came.
+**[Ende – letzter Chop, Wellenbruch, aus]**
+Oceanborn!
 
 ---
 
-## 4. Aufbau (ca. 3:15, 150 BPM)
+## 3. Aufbau (ca. 3:00, 150 BPM)
 
 | Takte | Teil | Was passiert |
 |---|---|---|
-| 1–16 | **Intro** | Pads, Meeresrauschen, Walsingen, Frauenstimme |
-| 17–24 | **Build 1** | Tropfen-Arp, Riser, "Let it rise…" |
-| 25–56 | **Drop 1** | Halftime-Dubstep, Growl-Bässe, Chop (instrumental) |
-| 57–68 | **Breakdown** | Klavier, Chor, zwei Zeilen Gesang |
-| 69–76 | **Build 2** | Snare-Roll, Arp wird schneller |
-| 77–108 | **Drop 2** | Four-on-the-Floor, Bass-House-Wobbles, Supersaws, Chor (instrumental) |
-| 109–120 | **Outro** | Pads, Meeresrauschen, letzte Zeile allein |
+| 1–8 | **Cold Open** | Wellenbruch auf der Eins, sofort Halftime-Beat, Growl, Chop |
+| 9–16 | **Strophe** | Beat läuft, Bass gefiltert, trockene Stimme vorne |
+| 17–24 | **Build 1** | Pluck-Arp, Snare-Roll, Riser |
+| 25–56 | **Drop 1** | Halftime-Dubstep, Growls, Chop (instrumental) |
+| 57–64 | **Breakdown** | Kick + Sub weiter, zwei Zeilen Gesang |
+| 65–72 | **Build 2** | Snare-Roll, Arp schneller |
+| 73–104 | **Drop 2** | Four-on-the-Floor, Bass-House-Wobbles, Supersaws |
+| 105–106 | **Ende** | Letzter Chop, Wellenbruch, harter Schluss |
 
 ---
 
-## 5. Produktions-Tipps
+## 4. Produktions-Tipps
 
-- **Kontrast ist alles:** Intro und Breakdown ganz weich (Hall, Pads, Klavier, Meer), damit die Drops umso härter wirken.
-- **Unterwasser-Moment:** Nach dem Wellenbruch alles für einen Takt durch einen Tiefpass bei ca. 300 Hz schicken, dann den Filter schlagartig öffnen. So "taucht" der Drop auf.
-- **Drop 1 halftime:** Snare auf Zählzeit 3, Growls im Call-and-Response mit dem Chop "o-o".
-- **Drop 2 gerade:** Gleiche Akkorde und gleicher Chop, aber Kick auf jeder Viertel, Chor-"Oh-oh" obendrauf.
-- **Walsingen als Faden:** Das tiefe Walsingen aus dem Intro taucht im Breakdown und Outro wieder auf, gepitcht auf G.
+- **Wellenbruch auf der Eins:** Der Song beginnt mit dem Crash der Welle, und genau darauf setzt der Drop-Beat ein. Kein Rauschen davor.
+- **Unterwasser-Moment kurz halten:** nur ein Takt Tiefpass bei ca. 300 Hz vor den Drops, dann Filter schlagartig auf. Das ist die einzige "leise" Stelle, und sie dauert unter zwei Sekunden.
+- **Stimme trocken:** kein Hall, höchstens ein kurzes Slap-Delay, nah und vorne im Mix.
+- **Drop 2 gerade:** gleiche Akkorde und gleicher Chop, Kick auf jeder Viertel.
 
 ---
 
-## 6. Suno-Prompt
-
-Suno blockiert Künstlernamen im Style-Feld, deshalb ist der Stil beschrieben statt benannt.
+## 5. Suno-Prompt
 
 **Style (Feld "Style of Music"):**
 
 ```
-melodic dubstep, 150 bpm, G minor, ethereal female vocal with reverb, emotional intro with ocean waves and whale song, glittering water-drop arpeggio build, heavy halftime drop with growling basses, gritty sound design, vocal chop "o-o oceanborn", crashing wave and underwater muffled filter before each drop, second drop switches to four-on-the-floor bass house wobbles, celestial supersaws and choir over the bass, euphoric and aggressive, festival anthem, long instrumental drops
+starts at full energy, immediate drop beat and growl bass, no intro, no fade-in, melodic dubstep, 150 bpm, G minor, dry close-mic female vocal, no reverb, confident and direct, crashing wave on the first beat, hard pluck arpeggio build, heavy halftime drop with growling basses, gritty sound design, vocal chop "o-o oceanborn", short underwater filter sweep before each drop, second drop four-on-the-floor bass house wobbles with bright supersaws, no choir, no bells, aggressive festival banger, long instrumental drops, hard ending
 ```
 
-**Lyrics-Feld:** Den Songtext aus Abschnitt 3 einfügen, mit diesen Meta-Tags (Regieanweisungen in Klammern weglassen):
+**Lyrics-Feld:** Den Songtext aus Abschnitt 2 einfügen, mit diesen Meta-Tags (Regieanweisungen in Klammern weglassen):
 
 ```
-[Intro: ethereal female vocal, pads, ocean waves, whale song]
-[Build: glittering arpeggio, riser]
+[Cold Open: wave crash, full energy, halftime drop beat, growl bass, vocal chop]
+[Verse: dry close female vocal, beat continues]
+[Build: pluck arpeggio, snare roll, riser]
 [Wave Crash FX, underwater filter]
 [Drop: halftime dubstep, growl bass, vocal chop]
 [Instrumental]
-[Breakdown: piano, choir, female vocal]
+[Breakdown: kick and sub continue, dry female vocal]
 [Build: snare roll, faster arpeggio]
 [Wave Crash FX, underwater filter]
-[Drop: four-on-the-floor, bass house wobbles, supersaws, choir]
+[Drop: four-on-the-floor, bass house wobbles, supersaws]
 [Instrumental]
-[Outro: pads, ocean waves, solo vocal]
+[End: final vocal chop, wave crash]
 ```
 
 **Tipps:**
-- Wenn Drop 2 auch halftime bleibt: "drop 2 four-on-the-floor kick" ganz vorne ins Style-Feld.
-- Wenn es zu sauber klingt: "riddim, tearout bass" ergänzen.
-- Wenn Suno zu viel singt: Breakdown-Zeilen weglassen, nur `[Breakdown: instrumental]`.
+- Wenn Suno trotzdem leise anfängt: neu generieren oder den Anfang im Suno-Editor abschneiden ("Crop").
+- Wenn Suno Meeresrauschen als Intro baut: "ocean ambience" darf nirgends im Prompt stehen, nur "wave crash".
+- Wenn die Stimme noch hallt: "dry vocal" zusätzlich in die Strophen-Tags schreiben.
 - 4 bis 6 Versionen erzeugen und die beste nehmen.
